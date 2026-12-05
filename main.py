@@ -25,11 +25,11 @@ def ev(b):
    elif p==2:m+=300;t+=KB[f]+KB[r];k+=1
    elif p==-1:m-=100;t-=RB[7-r]+CB[f]
    else:m-=300;t-=KB[f]+KB[r];k-=1
- if n<=8:t=t*2+25*k
- if b[0]==1:t+=10
- if b[3]==1:t+=10
- if b[28]==-1:t-=10
- if b[31]==-1:t-=10
+ if n<=8:t=t*2+30*k
+ if b[0]==1:t+=14
+ if b[3]==1:t+=14
+ if b[28]==-1:t-=14
+ if b[31]==-1:t-=14
  return m+t
 def jp(b,i,p,sg,pa,ca,out):
  f=0
